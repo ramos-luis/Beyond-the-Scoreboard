@@ -1,0 +1,17 @@
+,A1,A2,A3,A5,A6,A7
+"ln(budget), year before (FY T-1)",,0.175,,,,
+,,(0.137),,,,
+"ln(budget), year students applied (FY T)",0.192,,,,0.114,0.256*
+,(0.133),,,,(0.083),(0.128)
+"ln(budget), year after they enrolled (FY T+1)",,,0.228*,,,
+,,,(0.132),,,
+"ln(football budget), FY T",,,,-0.025,,
+,,,,(0.043),,
+"ln(non-football budget), FY T",,,,0.220*,,
+,,,,(0.122),,
+School fixed effects,Yes,Yes,Yes,Yes,Yes,Yes
+Year fixed effects,Yes,Yes,Yes,Yes,Yes,Yes
+School-specific trends,No,No,No,No,Yes,No
+Observations (school-cycles),722,670,722,713,722,620
+Schools (clusters),52,52,52,52,52,52
+Within R-squared,0.015,0.012,0.021,0.023,0.006,0.026

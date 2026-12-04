@@ -1,0 +1,9 @@
+check,result
+rows,795
+schools,53
+max_gap_categories_vs_total_dollars,0.0
+max_gap_football_pct_points,0.04994727101885488
+max_gap_admit_rate_points,0.04994024543096032
+max_gap_yield_points,0.049977855420500816
+fiscal_year_minus_fall_term,[1.0]
+football_spending_missing_rows,9

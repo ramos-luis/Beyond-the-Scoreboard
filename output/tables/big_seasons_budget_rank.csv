@@ -1,0 +1,45 @@
+sport,season,school,event,result,source,short,fy,football_exp,fb_rank,n_ranked,fb_quartile
+football,2010,Auburn University,BCS title game,champion,https://collegefootballplayoff.com/sports/2021/9/7/bcs-history,Auburn,2011,39069675.0,2.0,53,1
+football,2010,University of Oregon,BCS title game,runner-up,https://collegefootballplayoff.com/sports/2021/9/7/bcs-history,Oregon,2011,17374226.0,27.0,53,2
+football,2011,University of Alabama,BCS title game,champion,https://collegefootballplayoff.com/sports/2021/9/7/bcs-history,Alabama,2012,37774386.0,1.0,44,1
+football,2011,Louisiana State University,BCS title game,runner-up,https://collegefootballplayoff.com/sports/2021/9/7/bcs-history,LSU,2012,24671982.0,6.0,44,1
+football,2012,University of Alabama,BCS title game,champion,https://collegefootballplayoff.com/sports/2021/9/7/bcs-history,Alabama,2013,41549940.0,1.0,53,1
+football,2013,Florida State University,BCS title game,champion,https://collegefootballplayoff.com/sports/2021/9/7/bcs-history,Florida State,2014,32856508.0,6.0,53,1
+football,2013,Auburn University,BCS title game,runner-up,https://collegefootballplayoff.com/sports/2021/9/7/bcs-history,Auburn,2014,49639258.0,1.0,53,1
+football,2014,The Ohio State University,CFP semifinal,champion,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Ohio State,2015,29236140.0,14.0,53,1
+football,2014,University of Oregon,CFP semifinal,runner-up,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Oregon,2015,20724336.0,33.0,53,3
+football,2014,University of Alabama,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Alabama,2015,48640971.0,1.0,53,1
+football,2014,Florida State University,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Florida State,2015,31689962.0,10.0,53,1
+football,2015,University of Alabama,CFP semifinal,champion,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Alabama,2016,56214375.0,1.0,53,1
+football,2015,Clemson University,CFP semifinal,runner-up,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Clemson,2016,40877050.0,6.0,53,1
+football,2015,Michigan State University,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Michigan State,2016,36896168.0,10.0,53,1
+football,2015,University of Oklahoma,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Oklahoma,2016,39893246.0,7.0,53,1
+football,2016,Clemson University,CFP semifinal,champion,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Clemson,2017,43921242.0,5.0,53,1
+football,2016,University of Alabama,CFP semifinal,runner-up,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Alabama,2017,62252391.0,1.0,53,1
+football,2016,The Ohio State University,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Ohio State,2017,38520914.0,9.0,53,1
+football,2016,University of Washington,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Washington,2017,37660773.0,11.0,53,1
+football,2017,University of Alabama,CFP semifinal,champion,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Alabama,2018,62944471.0,1.0,53,1
+football,2017,University of Georgia,CFP semifinal,runner-up,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Georgia,2018,44909546.0,11.0,53,1
+football,2017,Clemson University,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Clemson,2018,46283756.0,8.0,53,1
+football,2017,University of Oklahoma,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Oklahoma,2018,39820566.0,16.0,53,2
+football,2018,Clemson University,CFP semifinal,champion,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Clemson,2019,55734030.0,3.0,53,1
+football,2018,University of Alabama,CFP semifinal,runner-up,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Alabama,2019,69718057.0,1.0,53,1
+football,2018,University of Oklahoma,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Oklahoma,2019,42752259.0,14.0,53,1
+football,2019,Louisiana State University,CFP semifinal,champion,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,LSU,2020,41403966.0,17.0,53,2
+football,2019,Clemson University,CFP semifinal,runner-up,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Clemson,2020,55990849.0,3.0,53,1
+football,2019,The Ohio State University,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Ohio State,2020,52616230.0,5.0,53,1
+football,2019,University of Oklahoma,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Oklahoma,2020,41455784.0,16.0,53,2
+football,2020,University of Alabama,CFP semifinal,champion,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Alabama,2021,59515883.0,1.0,53,1
+football,2020,The Ohio State University,CFP semifinal,runner-up,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Ohio State,2021,45176147.0,5.0,53,1
+football,2020,Clemson University,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Clemson,2021,47981806.0,3.0,53,1
+football,2021,University of Georgia,CFP semifinal,champion,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Georgia,2022,61722123.0,4.0,53,1
+football,2021,University of Alabama,CFP semifinal,runner-up,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Alabama,2022,78521050.0,1.0,53,1
+football,2021,University of Michigan,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Michigan,2022,52408535.0,11.0,53,1
+football,2021,University of Cincinnati,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Cincinnati,2022,23524235.0,50.0,53,4
+football,2022,University of Georgia,CFP semifinal,champion,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Georgia,2023,69069745.0,6.0,53,1
+football,2022,University of Michigan,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Michigan,2023,67845879.0,7.0,53,1
+football,2022,The Ohio State University,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Ohio State,2023,72382343.0,4.0,53,1
+football,2023,University of Michigan,CFP semifinal,champion,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Michigan,2024,72404170.0,7.0,53,1
+football,2023,University of Washington,CFP semifinal,runner-up,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Washington,2024,87566951.0,3.0,53,1
+football,2023,University of Texas at Austin,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Texas,2024,65770599.0,10.0,53,1
+football,2023,University of Alabama,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances,Alabama,2024,113835360.0,1.0,53,1
