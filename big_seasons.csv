@@ -1,0 +1,90 @@
+sport,season,school,event,result,source
+football,2008,University of Florida,BCS title game,champion,https://collegefootballplayoff.com/sports/2021/9/7/bcs-history
+football,2008,University of Oklahoma,BCS title game,runner-up,https://collegefootballplayoff.com/sports/2021/9/7/bcs-history
+football,2009,University of Alabama,BCS title game,champion,https://collegefootballplayoff.com/sports/2021/9/7/bcs-history
+football,2009,University of Texas at Austin,BCS title game,runner-up,https://collegefootballplayoff.com/sports/2021/9/7/bcs-history
+football,2010,Auburn University,BCS title game,champion,https://collegefootballplayoff.com/sports/2021/9/7/bcs-history
+football,2010,University of Oregon,BCS title game,runner-up,https://collegefootballplayoff.com/sports/2021/9/7/bcs-history
+football,2011,University of Alabama,BCS title game,champion,https://collegefootballplayoff.com/sports/2021/9/7/bcs-history
+football,2011,Louisiana State University,BCS title game,runner-up,https://collegefootballplayoff.com/sports/2021/9/7/bcs-history
+football,2012,University of Alabama,BCS title game,champion,https://collegefootballplayoff.com/sports/2021/9/7/bcs-history
+football,2013,Florida State University,BCS title game,champion,https://collegefootballplayoff.com/sports/2021/9/7/bcs-history
+football,2013,Auburn University,BCS title game,runner-up,https://collegefootballplayoff.com/sports/2021/9/7/bcs-history
+football,2014,The Ohio State University,CFP semifinal,champion,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2014,University of Oregon,CFP semifinal,runner-up,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2014,University of Alabama,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2014,Florida State University,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2015,University of Alabama,CFP semifinal,champion,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2015,Clemson University,CFP semifinal,runner-up,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2015,Michigan State University,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2015,University of Oklahoma,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2016,Clemson University,CFP semifinal,champion,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2016,University of Alabama,CFP semifinal,runner-up,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2016,The Ohio State University,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2016,University of Washington,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2017,University of Alabama,CFP semifinal,champion,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2017,University of Georgia,CFP semifinal,runner-up,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2017,Clemson University,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2017,University of Oklahoma,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2018,Clemson University,CFP semifinal,champion,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2018,University of Alabama,CFP semifinal,runner-up,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2018,University of Oklahoma,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2019,Louisiana State University,CFP semifinal,champion,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2019,Clemson University,CFP semifinal,runner-up,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2019,The Ohio State University,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2019,University of Oklahoma,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2020,University of Alabama,CFP semifinal,champion,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2020,The Ohio State University,CFP semifinal,runner-up,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2020,Clemson University,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2021,University of Georgia,CFP semifinal,champion,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2021,University of Alabama,CFP semifinal,runner-up,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2021,University of Michigan,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2021,University of Cincinnati,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2022,University of Georgia,CFP semifinal,champion,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2022,University of Michigan,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2022,The Ohio State University,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2023,University of Michigan,CFP semifinal,champion,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2023,University of Washington,CFP semifinal,runner-up,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2023,University of Texas at Austin,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2023,University of Alabama,CFP semifinal,semifinal,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2024,The Ohio State University,CFP semifinal,champion,https://www.si.com/college-football/college-football-playoff-history-full-list-of-champions-brackets-appearances
+football,2024,University of Texas at Austin,CFP semifinal,semifinal,https://www.nbcnewyork.com/news/sports/ncaaf/history-of-college-football-championship-games/5002701/
+football,2024,Pennsylvania State University,CFP semifinal,semifinal,https://www.nbcnewyork.com/news/sports/ncaaf/history-of-college-football-championship-games/5002701/
+basketball,2009,"University of North Carolina, Chapel Hill",Final Four,champion,NCAA record (not on the pages above; verify on ncaa.com)
+basketball,2009,Michigan State University,Final Four,runner-up,NCAA record (not on the pages above; verify on ncaa.com)
+basketball,2010,West Virginia University,Final Four,semifinal,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2010,Michigan State University,Final Four,semifinal,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2011,University of Kentucky,Final Four,semifinal,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2012,University of Kentucky,Final Four,champion,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2012,University of Kansas,Final Four,runner-up,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2012,The Ohio State University,Final Four,semifinal,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2012,University of Louisville,Final Four,semifinal,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2013,University of Louisville,Final Four,champion,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2013,University of Michigan,Final Four,runner-up,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2014,University of Kentucky,Final Four,runner-up,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2014,University of Florida,Final Four,semifinal,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2014,University of Wisconsin-Madison,Final Four,semifinal,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2015,University of Wisconsin-Madison,Final Four,runner-up,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2015,University of Kentucky,Final Four,semifinal,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2015,Michigan State University,Final Four,semifinal,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2016,"University of North Carolina, Chapel Hill",Final Four,runner-up,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2016,University of Oklahoma,Final Four,semifinal,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2017,"University of North Carolina, Chapel Hill",Final Four,champion,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2017,University of Oregon,Final Four,semifinal,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2017,University of South Carolina,Final Four,semifinal,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2018,University of Michigan,Final Four,runner-up,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2018,University of Kansas,Final Four,semifinal,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2019,University of Virginia,Final Four,champion,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2019,Texas Tech University,Final Four,runner-up,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2019,Auburn University,Final Four,semifinal,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2019,Michigan State University,Final Four,semifinal,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2021,University of Houston,Final Four,semifinal,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2021,"University of California, Los Angeles",Final Four,semifinal,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2022,University of Kansas,Final Four,champion,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2022,"University of North Carolina, Chapel Hill",Final Four,runner-up,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2024,Purdue University,Final Four,runner-up,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2024,University of Alabama,Final Four,semifinal,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2024,North Carolina State University,Final Four,semifinal,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2025,University of Florida,Final Four,champion,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2025,University of Houston,Final Four,runner-up,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
+basketball,2025,Auburn University,Final Four,semifinal,https://www.saturdaydownsouth.com/college-basketball/march-madness/final-four/appearances
