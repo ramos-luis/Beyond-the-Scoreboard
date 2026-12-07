@@ -183,5 +183,6 @@ Full numbers: [`output/results_summary.md`](output/results_summary.md) and
 
 ## AI assistance
 
-Parts of this code and documentation were drafted with help from Claude (Anthropic) and were reviewed,
-run and tested by the team. *(Edit this note to match your course's AI policy.)*
+This project used Claude (Anthropic), an AI assistant, to help draft and debug code and
+documentation. The team reviewed, ran and tested all of the work and is responsible for the
+analysis and conclusions. Every result can be reproduced from the code and data in this repository.
