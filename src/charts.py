@@ -12,6 +12,7 @@ Style (same on every chart): one accent color (crimson) on the thing the slide i
 everything else, values labeled directly instead of making people read an axis, thin hairlines.
 """
 
+import logging
 import textwrap
 from pathlib import Path
 
@@ -38,6 +39,9 @@ GRAY = "#BFBFBF"          # context bars and dots
 GRAY_DARK = "#8C8C8C"     # context lines and placebo marks
 ACCENT = "#9E1B32"        # crimson: the thing each chart is about
 BLUE = "#2C7BB6"          # second series, only where two series must be told apart
+
+# Without Inter, matplotlib notes that the fallback font has no semibold weight and uses bold. Harmless, so hide it.
+logging.getLogger("matplotlib.font_manager").setLevel(logging.ERROR)
 
 _installed = {f.name for f in font_manager.fontManager.ttflist}
 FONT = next((f for f in ["Inter", "Arial", "Helvetica", "DejaVu Sans"] if f in _installed), "DejaVu Sans")

@@ -17,18 +17,69 @@ Athletic spending  ──►  Big seasons  ──►  Applications
 **Answer in one line:** at 53 public power-conference schools, spending buys big seasons, but neither
 the spending nor the big seasons measurably brings in more applicants.
 
-## How to run it
+## Start here
 
-You need Python 3.9 or newer.
+**To read the analysis without running anything**, open these. Everything below was run before we
+submitted, so all the results are already saved:
+
+| Open this | What you'll see |
+|---|---|
+| [`walkthrough.ipynb`](walkthrough.ipynb) | The whole analysis step by step: code, tables and charts, with plain-English notes |
+| [`output/results_summary.md`](output/results_summary.md) | Every headline number in the presentation |
+| [`output/tables/regression_tables.md`](output/tables/regression_tables.md) | The regression tables (coefficients, clustered SEs, N) |
+| [`output/charts/`](output/charts/) | The charts used in the slides |
+
+## Quick start in VS Code (about 3 minutes)
+
+You need **Python 3.10 or newer** ([python.org/downloads](https://www.python.org/downloads/)) and
+**VS Code**. (Python 3.9 gives the same results, but on Macs its NumPy version prints a stream of
+harmless "matmul" warnings.)
+
+1. **Get the code.** On GitHub click **Code → Download ZIP** and unzip it, or run
+   `git clone https://github.com/ramos-luis/Beyond-the-Scoreboard.git`.
+2. **Open the folder in VS Code** (*File → Open Folder…*, choose `Beyond-the-Scoreboard`). If asked,
+   click **Yes, I trust the authors**, then **Install** for the recommended extensions (Python, Jupyter).
+3. **Set up Python, one time:** *Terminal → Run Task… →* **1. Set up Python (first time only)**. This
+   creates a private `.venv` folder inside the project and installs the packages in `requirements.txt`.
+   Nothing is installed system-wide.
+4. **Run the analysis:** *Terminal → Run Task… →* **2. Run the analysis**. It rebuilds every table and
+   chart in `output/` in about 5 seconds and prints the results summary.
+5. **Run the tests:** *Terminal → Run Task… →* **3. Run the 27 tests**. It should end with `27 passed`.
+6. **Run the notebook (optional):** open `walkthrough.ipynb`, click **Select Kernel** (top right) →
+   *Python Environments* → **.venv**, then **Run All**.
+
+If VS Code asks which Python interpreter to use, pick the one marked **.venv**. Once it's selected you
+can also press **F5** to run the analysis, or open the **Testing** panel (beaker icon) to run the tests.
+
+### Without VS Code (any terminal)
+
+macOS / Linux:
 
 ```bash
-pip install -r requirements.txt     # pandas, numpy, scipy, matplotlib, pytest
-python run_analysis.py              # rebuilds every table and chart (about 5 seconds)
-pytest                              # runs the 27 checks in tests/
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python run_analysis.py
+.venv/bin/python -m pytest
 ```
 
-`run_analysis.py` prints a plain-English summary of every headline number and saves it to
-`output/results_summary.md`.
+Windows (PowerShell):
+
+```powershell
+py -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python run_analysis.py
+.venv\Scripts\python -m pytest
+```
+
+### If something goes wrong
+
+- **"python3" / "py" is not recognized:** install Python from python.org (on Windows, tick *Add
+  python.exe to PATH*), then close and reopen VS Code.
+- **The notebook can't find `.venv`:** run task 1 first, then *Select Kernel* again.
+- **Charts look slightly different:** they use the Inter font when it's installed and fall back to
+  Arial or Helvetica otherwise. The numbers don't change.
+- `run_analysis.py` overwrites the files in `output/`. To get our submitted versions back, download
+  the repository again (or `git checkout -- output`).
 
 ## Data
 
@@ -53,6 +104,8 @@ athletic department.
 | 6 | `src/charts.py` | The presentation charts. |
 | | `src/config.py` | File paths, column names, school-name fixes and chart colors in one place. |
 | | `run_analysis.py` | Runs steps 1–6 in order and saves everything to `output/`. |
+| | `walkthrough.ipynb` | Calls the same functions step by step and shows each result (reads files only, writes nothing). |
+| | `.vscode/` | VS Code setup: the three Run Tasks, F5 launch, test discovery and recommended extensions. |
 
 ## Method in plain English
 

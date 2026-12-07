@@ -1,0 +1,15 @@
+{
+    // Run and Debug panel (or F5): runs the full analysis with the selected .venv interpreter
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run the analysis",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_analysis.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}
