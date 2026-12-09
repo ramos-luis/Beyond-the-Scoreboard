@@ -28,6 +28,7 @@ submitted, so all the results are already saved:
 | [`output/results_summary.md`](output/results_summary.md) | Every headline number in the presentation |
 | [`output/tables/regression_tables.md`](output/tables/regression_tables.md) | The regression tables (coefficients, clustered SEs, N) |
 | [`output/charts/`](output/charts/) | The charts used in the slides |
+| [`presentation/Beyond_the_Scoreboard_slides.pdf`](presentation/Beyond_the_Scoreboard_slides.pdf) | The presentation slides (23 slides). Slide 13 shows an earlier version of the spending-categories chart; the final numbers are in `output/results_summary.md` and `output/charts/04_spending_categories.png`. The conclusion is the same: no category is statistically significant. |
 
 ## Quick start in VS Code (about 3 minutes)
 
